@@ -1,0 +1,107 @@
+body{
+    background-color: rgb(30, 30, 30);
+}
+
+button{
+    height: 150px;
+    width: 150px;
+    border: 1px dotted whitesmoke;
+    border-radius: 50%;
+    position: fixed;
+    cursor: pointer;
+}
+
+#Rock{
+    background-image: url("rock.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: orangered;
+    top: 250px;
+    left: 325px;
+}
+
+#Scissor{
+    background-image: url("scissors.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: palevioletred;
+    top: 250px;
+    left: 675px;
+}
+
+#Paper{
+    background-image: url("paper.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: lightskyblue;
+    top: 250px;
+    left: 500px; 
+}
+
+span{
+    position: fixed;
+    color: whitesmoke;
+    font-size: 30px;
+}
+
+#yS{
+    top: 450px;
+    left: 400px;
+}
+
+#yStext{
+    top: 500px;
+    left: 340px;
+}
+
+#cS{
+    top: 450px;
+    left: 640px;
+}
+
+#cStext{
+    top: 500px;
+    left: 540px;
+}
+
+#rG{
+    background-color: red;
+    color: whitesmoke;
+    position: fixed;
+    top: 70px;
+    left: 500px;
+    z-index: -10;
+}
+
+#rG:active{
+    transform: scaleY(0.9) scaleX(-1);
+}
+
+#status{
+    color: #7dd3fc;
+    position: fixed;
+    top: 300px;
+    right: 200px;
+    font-size: 40px;
+}
+
+#fTP{
+    background-color: rgb(45, 45, 45);
+    color: whitesmoke;
+    border: 1px solid #7dd3fc;
+    height: 20px;
+    width: 50px;
+}
+
+#gFTP{
+    color: #7dd3fc;
+}
+
+#TP{
+    position: fixed;
+    left: 100px;
+    top: 50px;
+}
